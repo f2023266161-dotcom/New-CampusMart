@@ -11,7 +11,7 @@ export function Navbar() {
 
         <div className="flex items-center gap-4 text-sm">
           <NavLink href="/listings">Browse</NavLink>
-          <NavLink href="/sell">Sell</NavLink>
+          <NavLink href="/">Sell</NavLink>
           <Link
             href={{ pathname: "/listings", query: { category: "books" } }}
             className="text-muted-foreground hover:text-foreground"
